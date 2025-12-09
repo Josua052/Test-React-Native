@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Test React Native",
+    "slug": "test-react-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/GefamiLogo.png",
+    "scheme": "pseudocodetest",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.josuaronaldo.pseudocodetest"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/GefamiLogo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f64fd9d7-0080-4a7d-b3b7-4e4f0fa41f16"
+      }
+    }
+  }
+}
